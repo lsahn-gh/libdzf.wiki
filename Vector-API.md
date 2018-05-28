@@ -11,28 +11,28 @@ struct {
 ```
 It makes a vector with type, ``T``.
 
-## void dzf_vec_new_with(_vecptr, _cap_sze)
+## dzf_vec_new_with(_vecptr, _cap_sze) -> ret: void
 - *_vecptr* : A pointer to the vector struct.  
 - *_cap_sze* : Size of capacity.
 
 Initialize a vector with ``_cap_sze`` size of array.
 
-## void dzf_vec_new(_vecptr)
+## dzf_vec_new(_vecptr) -> ret: void
 - *_vecptr* : A pointer to the vector struct.
 
 Initialize a vector with default size of capacity, 8 (``DFLT_VEC_CAP`` in the file).
 
-## void dzf_vec_free(_vecptr)
+## dzf_vec_free(_vecptr) -> ret: void
 - *_vecptr* : A pointer to the vector struct.
 
 Free allocated memory to the ``data`` member.
 
-## int dzf_vec_size(_vecptr)
+## dzf_vec_size(_vecptr) -> ret: int
 - *_vecptr* : A pointer to the vector struct.
 
 Return how many elements it has.
 
-## int dzf_vec_cap(_vecptr)
+## dzf_vec_cap(_vecptr) -> ret: int
 - *_vecptr* : A pointer to the vector struct.
 
 Return capacity. It is used for expanding the space of the vector.
