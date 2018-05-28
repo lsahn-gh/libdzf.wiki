@@ -1,5 +1,4 @@
 # Vector API (vector.h)
-FYI, macro functions with ``_dzf`` are private scope. don't try to access them directly.
 
 ## vec_t(T) type.
 ```
