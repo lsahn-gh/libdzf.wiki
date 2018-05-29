@@ -13,6 +13,13 @@ One of the most difficulties in C programming is to implement data structures wi
 
 
 # Usage
+#### How to use the APIs.
+Please, take a look at ``examples/main.c``
+
+#### Compile options for examples.
+```
+CFLAGS=-Wall -Wpedantic -std=c99 -g
+```
 
 #### How to check memory errors, like leaks.
 ```
