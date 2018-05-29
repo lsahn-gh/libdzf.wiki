@@ -3,7 +3,7 @@ Vector is a data structure that the space of it is automatically extended the si
 However, this is **type-unsafe** vector data structure. functions are implemented based on ``#define`` directive.  
 You must always take care of the type, ``T``.
 
-As I mentioned before, it extends automatically it when the condition is met. But the extended size of the vector would be ``_cap`` multiply by 2 for every extending as below,
+When extended condition is met, the extended size of the vector would be ``_cap`` multiply by 2 for every extending as below,
 ```
 8 (with DFLT_VEC_CAP)
 16
