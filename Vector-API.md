@@ -1,8 +1,8 @@
 # Vector API (vector.h)
-Vector is a data structure that the space of it is automatically extended the size of it when there is no space for a ``value`` to be added.  
+Vector is a data structure that the space of it is automatically able to extend the size of it when there is no space for a ``value`` to be added.  
 However, this is **type-unsafe** vector data structure. functions are implemented based on ``#define`` directive. You must always take care of the type, ``T``.
 
-When extended condition is met, the extended size of the vector would be ``_cap`` multiply by 2 for every extending as below,
+When no space condition is met, the capacity would be multiplied by 2 for every extension as below,
 ```
 8 (with DFLT_VEC_CAP)
 16
