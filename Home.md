@@ -39,12 +39,12 @@ $ make memcheck
 ```
 
 # Way to analyze library
-I read a few books and documents to implement them and tried to figure out the syntax rules of C.  
-By the way, let us take a look at them.
-- C Programming: A Modern Approach, Second Edition by K.N.King
-- C99, N1256.
+References
+- C Programming: A Modern Approach by K.N.King
+- C99 std, N1256.
+- Data Structures and Algorithms Made Easy: Data Structures and Algorithmic Puzzles by Narasimha Karumanchi
 
-Also, a lot of tricks of it are based on 
+Also, lots of tricks of it depend on 
 - Sequence points and side-effects.
 - Difference between statement and expression.
 - ``,(Comma)`` operator.
